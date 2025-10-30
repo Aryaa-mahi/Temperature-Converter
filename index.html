@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h2>Temperature Converter</h2>
+    <div class="input-group">
+      <label for="temp">Degrees</label>
+      <input type="number" id="temp" placeholder="Enter temperature" />
+    </div>
+
+    <div class="input-group">
+      <label for="unit">Type</label>
+      <select id="unit">
+        <option value="fahrenheit">Fahrenheit</option>
+        <option value="celsius">Celsius</option>
+      </select>
+    </div>
+
+    <div class="input-group">
+      <label>Result</label>
+      <p id="result">-- °</p>
+    </div>
+
+    <button id="convertBtn">Convert</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
